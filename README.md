@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Carlos
 
-<!--
-**santistebanc/santistebanc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a React/TypeScript product engineer based in Berlin with 8+ years of professional experience building user-facing web applications.
 
-Here are some ideas to get you started:
+I focus on polished product UX, UI systems, forms, onboarding flows, interactive components, and practical full-stack product features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Recently I've been building independent apps with AI-assisted workflows, using coding agents, reusable skills, and AI SDKs to support planning, implementation, debugging, deployment, and iteration.
+
+## Selected work
+
+- OV Berlin: PWA for original-version cinema screenings in Berlin
+- Flyscan: flight comparison interface with search, filtering, and itinerary comparison
+- SnapQuiz: realtime multiplayer quiz with AI-generated questions
+- RankZap: realtime ranked-voting app
